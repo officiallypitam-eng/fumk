@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unobvious® — For the Brands who Refuses to Blend</title>
+  <meta name="description" content="Unobvious — The obvious stop for brands ready to evolve. From insight to identity." />
+  
+  <!-- Favicon -->
+  <link rel="icon" href="./public/images/logo.svg" type="image/svg+xml" />
+  
+  <!-- Google Fonts Fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Preload Fonts & Media -->
+  <link rel="preload" href="./public/fonts/PPPangramSans_Bold.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./public/fonts/PPNeueMontreal_Regular.otf" as="font" type="font/otf" crossorigin />
+  <link rel="preload" href="./public/images/hero_moodboard.jpg" as="image" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="./src/styles/fonts.css" />
+  <link rel="stylesheet" href="./src/styles/main.css" />
+
+  <!-- Global CDN Animation Engines with Local Offline Fallback -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script>
+    if (!window.gsap) document.write('<script src="./src/vendor/gsap.min.js"><\/script>');
+    if (!window.ScrollTrigger) document.write('<script src="./src/vendor/ScrollTrigger.min.js"><\/script>');
+    if (!window.Lenis) document.write('<script src="./src/vendor/lenis.min.js"><\/script>');
+  </script>
+</head>
+<body class="antialiased">
+
+  <!-- 1. Lumos Preloader Intro -->
+  <div class="lumos-preloader" aria-hidden="true">
+    <div class="lumos-text">
+      <span class="lumos-char js-lumos-char">u</span>
+      <span class="lumos-char js-lumos-char">n</span>
+      <span class="lumos-char js-lumos-char">o</span>
+      <span class="lumos-char js-lumos-char">b</span>
+      <span class="lumos-char js-lumos-char">v</span>
+      <span class="lumos-char js-lumos-char">i</span>
+      <span class="lumos-char js-lumos-char">o</span>
+      <span class="lumos-char js-lumos-char">u</span>
+      <span class="lumos-char js-lumos-char">s</span>
+    </div>
+  </div>
+
+  <!-- 2. Header & Main Navigation -->
+  <header class="main-header">
+    <nav class="main-nav" aria-label="main navigation">
+      <div class="nav-left">
+        <a class="logo js-header-element" href="/" aria-label="Unobvious Home">
+          <img src="./public/images/logo.svg" alt="Unobvious Logo" class="brand-logo-svg" style="height: clamp(24px, 2.5vw, 32px); width: auto; display: block;" />
+        </a>
+      </div>
+      <div class="nav-right">
+        <div class="nav-links">
+          <button class="nav-link-btn js-header-element" data-scroll-to="#services">Services</button>
+          <button class="nav-link-btn js-header-element" data-scroll-to="#about">About</button>
+          <a href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" class="btn-book-call js-header-element">Book a Call</a>
+        </div>
+        <button class="mobile-menu-btn js-header-element" aria-label="Toggle Navigation Menu">Menu</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Fullscreen Menu Overlay -->
+  <div class="mobile-overlay" aria-hidden="true">
+    <div class="mobile-menu-items">
+      <a class="mobile-menu-link" href="#services">Services</a>
+      <a class="mobile-menu-link" href="#about">About</a>
+      <a class="mobile-menu-link" href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" style="font-size: clamp(1.8rem, 6vw, 2.5rem); opacity: 0.85;">Book a Call</a>
+    </div>
+  </div>
+
+  <!-- Main Scrollable Content Container -->
+  <div class="content-wrapper">
+    <main>
+
+      <!-- 3. Hero Section (Stage 1 & Stage 2) -->
+      <section id="hero" class="hero-wrapper">
+        
+        <!-- Stage 1: Hero Banner & Headline -->
+        <div class="hero-stage-1">
+          <div class="hero-bg-media">
+            <img src="./public/images/hero_moodboard.jpg?v=20250817" alt="Unobvious Brand Narrative Artwork" />
+          </div>
+          <div class="hero-bg-overlay"></div>
+
+          <div class="hero-content">
+            <h1 class="hero-title hero-copy js-hero-title">
+              For the Brands who <span class="highlight-wrap"><span class="highlight-word">Refuses</span><svg class="highlighter-stroke" viewBox="0 0 280 44" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M 6,24 C 65,14 185,12 274,22 C 210,32 90,38 12,32 C 75,22 195,18 270,26" stroke-width="26" /></svg></span> to Blend
+            </h1>
+            <div class="hero-subrow">
+              <p class="hero-subtitle hero-subcopy js-hero-subtitle">
+                The obvious stop for brands ready to evolve.
+              </p>
+            </div>
+            <div class="hero-cta-wrap">
+              <a href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" class="hero-get-in-touch-btn js-hero-cta">
+                <span>Book a FREE Audit</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="scroll-indicator">
+            <span class="scroll-text js-header-element">(scroll)</span>
+          </div>
+        </div>
+
+        <!-- Stage 2: Narrative & 3 Strategic Pillars -->
+        <div id="about" class="hero-stage-2">
+          <p class="hero-subcopy narrative-text js-appearing-text">
+            We partner with founders, executives, and ambitious teams to shape perception, build communities, and create brands people remember. From emerging ventures to global innovators, we turn ideas into distinctive voices, compelling stories, and experiences that travel beyond the screen.
+          </p>
+
+          <hr class="hero-divider" />
+
+          <div class="pillars-row">
+            <div class="pillars-spacer"></div>
+            <div class="pillars-content">
+              
+              <div class="pillar-item">
+                <h3 class="pillar-title js-appearing-text">End-to-End</h3>
+                <p class="pillar-desc js-appearing-text">
+                  From strategic direction to creator partnerships to high-performance digital presence, our process connects every touchpoint. Every project is approached with precision, cultural insight, and intent.
+                </p>
+              </div>
+
+              <div class="pillar-item">
+                <h3 class="pillar-title js-appearing-text">Built To Adapt</h3>
+                <p class="pillar-desc js-appearing-text">
+                  We don’t follow rigid playbooks or inflate scope. Our approach responds to real audiences, leaving room for iteration, experimentation, and evolution as priorities shift.
+                </p>
+              </div>
+
+              <div class="pillar-item">
+                <h3 class="pillar-title js-appearing-text">Always in</h3>
+                <p class="pillar-desc js-appearing-text">
+                  Nothing is locked in. Amplify, recalibrate, pause, or change direction — you stay in control at every stage of the collaboration.
+                </p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- 4. Full-Bleed Media Section (Section 3 Photo) -->
+      <section class="full-bleed-media" aria-label="Brand Visual Showcase">
+        <img src="./public/images/section3_tactile_moodboard.jpg?v=3" alt="Unobvious Visual Experience Showcase" />
+      </section>
+
+      <!-- 5. Straight Infinite Marquee Transition -->
+      <section class="marquee-transition-section" aria-label="Brand Philosophy Marquee">
+        <div class="straight-marquee-wrapper">
+          <div class="straight-marquee-track">
+            <div class="marquee-group">
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+            </div>
+            <div class="marquee-group" aria-hidden="true">
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+              <span class="marquee-item">The Obvious choice for Brands ready to do the UnObvious.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Services Section -->
+      <section id="services" class="services-section">
+        
+        <div class="services-top-row">
+          <div class="services-title-col">
+            <h2 class="js-category-title">Services</h2>
+          </div>
+          <div class="services-intro-col">
+            <p class="hero-subcopy js-appearing-text">
+              We create culture, build influence, and drive growth.
+            </p>
+            <p class="work-body-p js-appearing-text" style="color: rgba(240, 238, 233, 0.85); margin-top: 1rem;">
+              We connect brands with people through strategy, creativity, and ideas that get noticed.
+            </p>
+            <p class="work-tagline js-appearing-text" style="color: var(--color-light); margin-top: 2rem; letter-spacing: 0.08em; text-transform: uppercase;">
+              STRATEGY. INFLUENCE. CULTURE. IMPACT.
+            </p>
+            <p class="work-body-p js-appearing-text" style="color: rgba(240, 238, 233, 0.8); margin-top: 1rem;">
+              From creators to campaigns, we build brands that stay relevant, resonate, and move people to action.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 Service Cards Reel -->
+        <div class="services-reel">
+          
+          <!-- Card 1: Influencer Marketing -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">01</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Influencer Marketing</h3>
+              <p class="service-card-tagline">Turn influence into impact.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Influencer Strategy</li>
+              <li>· Creator Partnerships</li>
+              <li>· Campaign Management</li>
+              <li>· Content Collaborations</li>
+            </ul>
+          </article>
+
+          <!-- Card 2: Branding -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">02</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Branding</h3>
+              <p class="service-card-tagline">Build a brand people remember.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Brand Strategy</li>
+              <li>· Brand Identity</li>
+              <li>· Brand Positioning</li>
+              <li>· Brand Guidelines</li>
+            </ul>
+          </article>
+
+          <!-- Card 3: Social Media Marketing -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">03</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Social Media Marketing</h3>
+              <p class="service-card-tagline">Make your brand part of the conversation.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Social Strategy</li>
+              <li>· Content Creation</li>
+              <li>· Community Management</li>
+              <li>· Paid Social</li>
+            </ul>
+          </article>
+
+          <!-- Card 4: Experiential Marketing -->
+          <article class="service-card js-service-card">
+            <span class="service-card-num">04</span>
+            <div class="service-card-header">
+              <h3 class="service-card-title">Experiential Marketing</h3>
+              <p class="service-card-tagline">Create moments people remember.</p>
+            </div>
+            <ul class="service-card-list">
+              <li>· Brand Activations</li>
+              <li>· Experiential Campaigns</li>
+              <li>· Guerrilla Marketing</li>
+              <li>· Cultural Experiences</li>
+            </ul>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- 8. Call to Action ("Ready to Start?") -->
+      <section class="cta-section">
+        <div class="cta-row">
+          <div class="cta-left">
+            <h2 class="js-category-title">Ready<br />to start ?</h2>
+          </div>
+          <div class="cta-right">
+            <p class="cta-text js-appearing-text">
+              If you’re looking to define your brand with clarity and intention,<br />
+              <span class="cta-text-bold">we’d love to hear from you.</span>
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <!-- 9. Fixed Parallax Footer (Revealed from behind content-wrapper) -->
+  <footer class="fixed-footer">
+    <div class="footer-top-spacer"></div>
+
+    <div class="footer-center">
+      <div class="footer-email-wrap">
+        <a href="https://calendar.app.google/bsZwUtBj2QwSzgjs9" target="_blank" rel="noopener noreferrer" class="footer-book-call-btn">
+          <span>Get in Touch</span>
+        </a>
+        <a href="mailto:be@unobvious.site" class="footer-email">
+          be@unobvious.site
+        </a>
+        <div class="footer-social-links">
+          <a href="https://www.instagram.com/beunobvious?igsh=dnQxc2I1bHNjZWls&amp;utm_source=qr" target="_blank" rel="noopener noreferrer" class="footer-social-link">Instagram</a>
+          <a href="https://www.linkedin.com/company/beunobvious/" target="_blank" rel="noopener noreferrer" class="footer-social-link">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Application Entrypoint -->
+  <!-- Application Logic -->
+  <script>
+  // Lenis Smooth Scroll Integration with GSAP ScrollTrigger
+
+let lenisInstance = null;
+
+function initSmoothScroll() {
+  if (typeof window === 'undefined') return;
+
+  // Initialize Lenis
+  if (typeof window.Lenis !== 'undefined') {
+    lenisInstance = new window.Lenis({
+      duration: 1.2,
+      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      orientation: 'vertical',
+      gestureOrientation: 'vertical',
+      smoothWheel: true,
+      wheelMultiplier: 1,
+      touchMultiplier: 1.5,
+      infinite: false,
+    });
+  }
+
+  // Synchronize Lenis with GSAP ScrollTrigger
+  if (lenisInstance && window.gsap && window.ScrollTrigger) {
+    lenisInstance.on('scroll', window.ScrollTrigger.update);
+
+    window.gsap.ticker.add((time) => {
+      lenisInstance.raf(time * 1000);
+    });
+
+    window.gsap.ticker.lagSmoothing(0);
+  }
+
+  // Anchor click handling with smooth scroll
+  document.querySelectorAll('a[href^="#"], button[data-scroll-to]').forEach((elem) => {
+    elem.addEventListener('click', (e) => {
+      const targetId = elem.getAttribute('href') || elem.getAttribute('data-scroll-to');
+      if (targetId && targetId !== '#') {
+        e.preventDefault();
+        const targetElem = document.querySelector(targetId);
+        if (targetElem) {
+          if (lenisInstance) {
+            lenisInstance.scrollTo(targetElem, { offset: 0, duration: 1.5 });
+          } else {
+            targetElem.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      }
+    });
+  });
+
+  return lenisInstance;
+}
+
+function getLenis() {
+  return lenisInstance;
+}
+
+  // GSAP Animations & ScrollTrigger Timelines
+
+function initAnimations() {
+  const gsap = window.gsap;
+  const ScrollTrigger = window.ScrollTrigger;
+
+  if (!gsap) return;
+  if (ScrollTrigger) {
+    gsap.registerPlugin(ScrollTrigger);
+  }
+
+  // 1. Text Splitting for Appearing Text
+  splitAppearingText();
+
+  // 2. Preloader & Lumos Intro Sequence
+  const introTl = gsap.timeline({
+    defaults: { ease: 'power3.out' }
+  });
+
+  const lumosChars = document.querySelectorAll('.js-lumos-char');
+  const preloader = document.querySelector('.lumos-preloader');
+  const headerElements = document.querySelectorAll('.js-header-element');
+  const heroTitle = document.querySelector('.js-hero-title');
+  const heroSubtitle = document.querySelector('.js-hero-subtitle');
+  const scrollText = document.querySelector('.scroll-text');
+
+  if (lumosChars.length && preloader) {
+    introTl
+      .to(lumosChars, {
+        y: '0%',
+        duration: 1.1,
+        stagger: 0.04,
+        ease: 'power4.out',
+        delay: 0.2
+      })
+      .to(lumosChars, {
+        y: '-10%',
+        opacity: 0.8,
+        duration: 0.4,
+        ease: 'power2.inOut'
+      }, '+=0.2')
+      .to(preloader, {
+        yPercent: -100,
+        duration: 1.0,
+        ease: 'expo.inOut'
+      }, '-=0.1')
+      .from(headerElements, {
+        opacity: 0,
+        y: 10,
+        duration: 0.8,
+        stagger: 0.08,
+        ease: 'power3.out'
+      }, '-=0.5')
+      .from(heroTitle, {
+        opacity: 0,
+        y: 30,
+        duration: 1.1,
+        ease: 'power3.out'
+      }, '-=0.7')
+      .from(heroSubtitle, {
+        opacity: 0,
+        y: 20,
+        duration: 0.9,
+        ease: 'power3.out'
+      }, '-=0.7')
+      .fromTo('.highlighter-stroke path', {
+        strokeDashoffset: 800
+      }, {
+        strokeDashoffset: 0,
+        duration: 0.9,
+        ease: 'power2.out'
+      }, '-=0.5')
+      .from('.js-hero-cta', {
+        opacity: 0,
+        y: 20,
+        duration: 0.8,
+        ease: 'power3.out'
+      }, '-=0.6')
+      .from(scrollText, {
+        opacity: 0,
+        duration: 0.8
+      }, '-=0.4');
+  }
+
+  // 3. ScrollTrigger Animations
+  if (ScrollTrigger) {
+    // Hero Background Media Parallax
+    const heroMedia = document.querySelector('.hero-bg-media img');
+    if (heroMedia) {
+      gsap.to(heroMedia, {
+        scale: 1.15,
+        yPercent: 10,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '.hero-stage-1',
+          start: 'top top',
+          end: 'bottom top',
+          scrub: true
+        }
+      });
+    }
+
+    // Hero Text Fade-out on scroll
+    const heroContent = document.querySelector('.hero-content');
+    if (heroContent) {
+      gsap.to(heroContent, {
+        opacity: 0,
+        y: -40,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: '.hero-stage-1',
+          start: 'top top',
+          end: '70% top',
+          scrub: true
+        }
+      });
+    }
+
+    // Full Bleed Media Parallax
+    const fullBleedImg = document.querySelector('.full-bleed-media img');
+    if (fullBleedImg) {
+      gsap.fromTo(fullBleedImg, 
+        { scale: 1.15, yPercent: -8 },
+        {
+          scale: 1.0,
+          yPercent: 8,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '.full-bleed-media',
+            start: 'top bottom',
+            end: 'bottom top',
+            scrub: true
+          }
+        }
+      );
+    }
+
+    // Appearing text word-by-word reveal (smooth editorial reveal matching reference)
+    const appearingParagraphs = document.querySelectorAll('.js-appearing-text');
+    appearingParagraphs.forEach((p) => {
+      const words = p.querySelectorAll('.word-inner');
+      if (words.length) {
+        gsap.fromTo(words, 
+          { y: '115%', opacity: 0 },
+          {
+            y: '0%',
+            opacity: 1,
+            duration: 0.85,
+            stagger: 0.014,
+            ease: 'power3.out',
+            scrollTrigger: {
+              trigger: p,
+              start: 'top 88%',
+              toggleActions: 'play none none none'
+            }
+          }
+        );
+      }
+    });
+
+    // Hero Stage 2 Divider Line Draw
+    const heroDivider = document.querySelector('.hero-divider');
+    if (heroDivider) {
+      gsap.fromTo(heroDivider,
+        { scaleX: 0, transformOrigin: 'left center' },
+        {
+          scaleX: 1,
+          duration: 1.2,
+          ease: 'power3.inOut',
+          scrollTrigger: {
+            trigger: heroDivider,
+            start: 'top 90%',
+            toggleActions: 'play none none none'
+          }
+        }
+      );
+    }
+
+    // Selected Works Category Title reveal
+    const categoryTitles = document.querySelectorAll('.js-category-title');
+    categoryTitles.forEach((title) => {
+      gsap.from(title, {
+        y: 40,
+        opacity: 0,
+        duration: 1.0,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: title,
+          start: 'top 85%'
+        }
+      });
+    });
+
+    // Services Cards Stagger Reveal
+    const serviceCards = document.querySelectorAll('.js-service-card');
+    if (serviceCards.length) {
+      gsap.from(serviceCards, {
+        y: 50,
+        opacity: 0,
+        duration: 0.9,
+        stagger: 0.12,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.services-reel',
+          start: 'top 80%'
+        }
+      });
+    }
+
+    // CTA "Ready to Start" subtle scale
+    const ctaSection = document.querySelector('.cta-section');
+    if (ctaSection) {
+      gsap.from(ctaSection.querySelectorAll('.cta-text, .js-category-title'), {
+        y: 35,
+        opacity: 0,
+        duration: 1,
+        stagger: 0.15,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: ctaSection,
+          start: 'top 80%'
+        }
+      });
+    }
+  }
+}
+
+// Helper: Split text into word spans
+function splitAppearingText() {
+  const elements = document.querySelectorAll('.js-appearing-text');
+  elements.forEach((el) => {
+    // Avoid double splitting
+    if (el.dataset.splitDone) return;
+    el.dataset.splitDone = 'true';
+
+    const rawHTML = el.innerHTML;
+    // Process text nodes while keeping nested spans intact
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = rawHTML;
+
+    wrapTextNodes(tempDiv);
+    el.innerHTML = tempDiv.innerHTML;
+  });
+}
+
+function wrapTextNodes(node) {
+  if (node.nodeType === Node.TEXT_NODE) {
+    const text = node.textContent.trim();
+    if (!text) return;
+    const words = node.textContent.split(/\s+/);
+    const fragment = document.createDocumentFragment();
+
+    words.forEach((word, index) => {
+      if (word.length > 0) {
+        const wrap = document.createElement('span');
+        wrap.className = 'word-wrap';
+        const inner = document.createElement('span');
+        inner.className = 'word-inner';
+        inner.textContent = word;
+        wrap.appendChild(inner);
+        fragment.appendChild(wrap);
+
+        if (index < words.length - 1) {
+          fragment.appendChild(document.createTextNode(' '));
+        }
+      }
+    });
+
+    node.parentNode.replaceChild(fragment, node);
+  } else if (node.nodeType === Node.ELEMENT_NODE) {
+    // Skip if it's already an indent or special span
+    if (!node.classList.contains('narrative-indent') && !node.classList.contains('word-wrap')) {
+      Array.from(node.childNodes).forEach(wrapTextNodes);
+    }
+  }
+}
+
+  // Straight Infinite Horizontal Marquee Initialization
+
+function initCurvedMarquee() {
+  const track = document.querySelector('.straight-marquee-track');
+  if (track) {
+    track.style.animationPlayState = 'running';
+  }
+}
+
+  // Mobile Fullscreen Menu Toggle & Navigation
+
+
+
+function initMobileMenu() {
+  const menuBtn = document.querySelector('.mobile-menu-btn');
+  const overlay = document.querySelector('.mobile-overlay');
+  const menuLinks = document.querySelectorAll('.mobile-menu-link');
+
+  if (!menuBtn || !overlay) return;
+
+  let isOpen = false;
+
+  function toggleMenu() {
+    isOpen = !isOpen;
+    if (isOpen) {
+      overlay.classList.add('active');
+      menuBtn.textContent = 'Close';
+      document.body.style.overflow = 'hidden';
+      const lenis = getLenis();
+      if (lenis) lenis.stop();
+    } else {
+      overlay.classList.remove('active');
+      menuBtn.textContent = 'Menu';
+      document.body.style.overflow = '';
+      const lenis = getLenis();
+      if (lenis) lenis.start();
+    }
+  }
+
+  menuBtn.addEventListener('click', toggleMenu);
+
+  menuLinks.forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const targetId = link.getAttribute('href');
+      toggleMenu();
+
+      setTimeout(() => {
+        const targetElem = document.querySelector(targetId);
+        if (targetElem) {
+          const lenis = getLenis();
+          if (lenis) {
+            lenis.scrollTo(targetElem, { duration: 1.2 });
+          } else {
+            targetElem.scrollIntoView({ behavior: 'smooth' });
+          }
+        }
+      }, 350);
+    });
+  });
+}
+
+
+  document.addEventListener('DOMContentLoaded', function() {
+    try { initSmoothScroll(); } catch(e) { console.warn('Smooth scroll init:', e); }
+    try { initAnimations(); } catch(e) { console.warn('Animations init:', e); }
+    try { initCurvedMarquee(); } catch(e) { console.warn('Marquee init:', e); }
+    try { initMobileMenu(); } catch(e) { console.warn('Menu init:', e); }
+
+    // Safeguard: Ensure preloader is always dismissed
+    setTimeout(function() {
+      var p = document.querySelector('.lumos-preloader');
+      if (p) {
+        p.style.opacity = '0';
+        p.style.pointerEvents = 'none';
+        setTimeout(function() { p.style.display = 'none'; }, 500);
+      }
+    }, 2200);
+  });
+  </script>
+</body>
+</html>
